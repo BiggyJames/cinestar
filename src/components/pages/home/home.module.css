@@ -1,0 +1,691 @@
+.home {
+  width: 100vw;
+  overflow-x: hidden;
+  overflow-y: visible;
+}
+
+/* COVER CSS */
+.cover {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(61, 61, 61);
+}
+
+.coverimg {
+  width: 200%;
+  opacity: 30%;
+  z-index: 100;
+}
+
+.covercontent {
+  position: absolute;
+  top: 170px;
+  width: 100vw;
+  z-index: 1000;
+}
+
+.coverheader1 {
+  text-align: center;
+  font-family: "Quicksand", sans-serif;
+  font-size: 25px;
+  color: white;
+}
+
+.coverheader2 {
+  text-align: center;
+  font-size: 50px;
+  font-weight: 100;
+  color: white;
+}
+
+.coverheader3 {
+  text-align: center;
+  font-size: 50px;
+  color: #f07232;
+  font-weight: 100;
+}
+
+.covertext {
+  font-size: 20px;
+  color: white;
+  text-align: center;
+  width: 300px;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-top: 10px;
+  font-family: "Quicksand", sans-serif;
+}
+
+.awards {
+  background-color: black;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  gap: 40px;
+  height: 650px;
+  width: 100vw;
+  box-shadow: 0px -50px 100px 100px black;
+  z-index: 1000;
+}
+
+.award {
+  width: 350px;
+  margin-top: 0px;
+}
+/* END OF COVER CSS */
+
+/* VALUE SECTION CSS */
+.valuesection {
+  height: 700px;
+  padding: 30px;
+  padding-top: 100px;
+  background-color: black;
+  z-index: 1000;
+}
+
+.vheader1 {
+  color: #f07232;
+  font-family: "Quicksand", sans-serif;
+  font-size: 20px;
+}
+
+.vheader2 {
+  color: white;
+  font-weight: 100;
+  font-size: 27px;
+  margin-top: 10px;
+}
+
+.vtext {
+  font-family: "Quicksand", sans-serif;
+  color: white;
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+.videosection {
+  margin-top: 20px;
+}
+
+.video {
+  width: 100%;
+}
+
+.vidtext {
+  color: white;
+  padding: 10px;
+}
+
+.vtext1 {
+  color: white;
+  margin-top: 10px;
+  font-size: 18px;
+  font-family: "Quicksand", sans-serif;
+}
+
+.numbersection {
+  margin-top: 40px;
+}
+
+.nheader {
+  font-family: "Quicksand", sans-serif;
+  font-size: 50px;
+  font-weight: 1000;
+  text-align: center;
+  color: #f07232;
+}
+
+.ntext {
+  font-family: "Quicksand", sans-serif;
+  font-size: 30px;
+  font-weight: 500;
+  color: white;
+  text-align: center;
+}
+/* END OF VALUE SECTION CSS */
+
+/* PORTFOLIO CSS */
+.portfolio {
+  background-color: rgb(33, 33, 33);
+  height: 850px;
+  padding-top: 100px;
+}
+
+.porttop {
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 340px;
+}
+
+.pheader1 {
+  font-family: "Quicksand", sans-serif;
+  font-size: 25px;
+  color: #f07232;
+}
+
+.pheader2 {
+  color: white;
+  font-weight: 500;
+}
+
+.slider {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  width: 100%;
+  max-width: 800px;
+  margin: auto;
+  margin-top: 40px;
+}
+
+.slidesection {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.slide {
+  min-width: 100%;
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+}
+
+.slide img {
+  width: 100%;
+}
+
+.slide.active {
+  opacity: 1;
+}
+
+.arrow {
+  background: none;
+  border: none;
+  font-size: 40px;
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  color: rgb(255, 251, 0);
+  text-shadow: 0 0 8px rgba(0, 0, 0, 0.7);
+}
+
+.arrow:first-of-type {
+  left: 10px;
+}
+
+.arrow:last-of-type {
+  right: 10px;
+}
+
+.slidetext {
+  margin-top: 30px;
+  padding: 15px;
+}
+
+.stext {
+  font-family: "Quicksand", sans-serif;
+  font-size: 20px;
+  color: white;
+  margin-top: 20px;
+}
+/* END OF PORTFOLIO CSS */
+
+/* SERVICE CSS */
+.service {
+  height: 1000px;
+  background-image: url("/images/liquifer.png");
+  background-color: rgb(15, 15, 15);
+  background-blend-mode: overlay;
+  background-size: 200%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.servtop {
+  margin-top: 100px;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.servheader1 {
+  font-family: "Quicksand", sans-serif;
+  font-size: 25px;
+  color: #f07232;
+}
+
+.servheader2 {
+  font-size: 30px;
+  font-weight: 100;
+  color: #ffffff;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.servsection {
+  margin-top: 50px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  width: 340px;
+}
+
+.left {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.sicon {
+  color: #f07232;
+  font-size: 80px;
+}
+
+.servsechead {
+  font-size: 20px;
+  color: white;
+  font-weight: 100;
+}
+
+.servtext {
+  font-size: 17px;
+  color: white;
+  margin-top: 20px;
+}
+/* END OF SERVICE CSS */
+
+/* HISTORE CSS */
+.historie {
+  padding: 20px;
+  padding-top: 100px;
+  height: 700px;
+  background-color: black;
+}
+
+.hisheader1 {
+  font-family: "Quicksand", sans-serif;
+  font-size: 25px;
+  color: #f07232;
+}
+
+.hisheader2 {
+  color: white;
+  font-weight: 100;
+  margin-top: 10px;
+}
+
+.htext {
+  color: white;
+  padding: 5px;
+  margin-top: 10px;
+  font-size: 17px;
+  font-family: "Quicksand", sans-serif;
+}
+
+.ceo {
+  margin-top: 50px;
+}
+
+.cheader1 {
+  color: #f07232;
+  font-size: 25px;
+}
+
+.cheader2 {
+  color: white;
+  font-family: "Quicksand", sans-serif;
+  font-size: 25px;
+  font-weight: 500;
+}
+
+.cimg {
+  width: 90vw;
+  margin-top: 10px;
+}
+/* END OF HISTORIE CSS */
+
+/* REVIEWS CSS */
+.reviews {
+  height: 600px;
+  background-color: black;
+  padding: 20px;
+}
+
+.rtop {
+  margin-top: 20px;
+}
+
+.rheader1 {
+  font-family: "Quicksand", sans-serif;
+  font-size: 25px;
+  color: #f07232;
+  text-align: center;
+}
+
+.rheader2 {
+  color: white;
+  font-size: 27px;
+  font-weight: 100;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.rtext {
+  color: white;
+  text-align: center;
+  font-size: 17px;
+  padding: 10px;
+  font-family: "Quicksand", sans-serif;
+  margin-top: 30px;
+}
+/* END OF REVIEWS CSS */
+
+/* KONTAKT CSS */
+.kontakt {
+  height: 1100px;
+  background-color: black;
+}
+
+.ktop {
+  padding: 30px;
+  z-index: 1000;
+}
+
+.kheader1 {
+  color: #f07232;
+  font-family: "Quicksand", sans-serif;
+  font-size: 25px;
+}
+
+.kheader2 {
+  color: white;
+  font-size: 25px;
+  font-weight: 100;
+  margin-top: 10px;
+}
+
+.ktext {
+  color: white;
+  font-family: "Quicksand", sans-serif;
+  margin-top: 10px;
+}
+
+.kformular {
+  background-image: url("/images/studie2.jpg");
+  background-size: 400%;
+  background-position-x: -500px;
+  background-position-y: -200px;
+  background-blend-mode: overlay;
+  background-color: rgb(39, 39, 39);
+  padding-bottom: 50px;
+  z-index: 500;
+}
+
+.kontaktinfo {
+  padding: 40px;
+}
+
+.infosection {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-top: 50px;
+}
+
+.infoicon {
+  color: #f07232;
+  font-size: 40px;
+}
+
+.infotext {
+  color: white;
+  font-size: 20px;
+  font-family: "Quicksand", sans-serif;
+  margin-left: 20px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.input {
+  width: 300px;
+  height: 30px;
+  padding: 10px;
+  background: transparent;
+  color: white;
+  outline: none;
+  font-family: "Quicksand", sans-serif;
+  font-size: 15px;
+}
+
+.input::placeholder {
+  color: white;
+}
+
+.textarea {
+  color: white;
+  resize: none;
+  width: 300px;
+  height: 100px;
+  padding: 10px;
+  background: transparent;
+  font-family: "Quicksand", sans-serif;
+  font-size: 15px;
+  outline: none;
+}
+
+.textarea::placeholder {
+  color: white;
+}
+
+.submitsection {
+  display: flex;
+  justify-content: start;
+  width: 320px;
+}
+
+.submitbtn {
+  width: 200px;
+  height: 50px;
+  background: transparent;
+  color: #f07232;
+  border: 2px solid #f07232;
+  font-family: "Quicksand", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.confirmoverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.confirmbox {
+  background: #000000;
+  border-radius: 16px;
+  height: 100vh;
+  padding: 28px 24px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.confirmtitle {
+  font-family: "Quicksand", sans-serif;
+  font-size: 24px;
+  color: white;
+  margin-top: 200px;
+}
+
+.confirmtext {
+  font-family: "Quicksand", sans-serif;
+  color: #ffffff;
+  margin-top: 30px;
+}
+
+.confirmclose {
+  font-family: "Quicksand", sans-serif;
+  font-size: 15px;
+  font-weight: 1000;
+  background-color: #000000;
+  border: 2px solid #f07232;
+  color: #f07232;
+  padding: 15px;
+  width: 200px;
+  margin-top: 50px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .confirmBox {
+    transform: scale(0.98);
+    opacity: 0;
+    animation: pop 0.18s ease forwards;
+  }
+  @keyframes pop {
+    to {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+}
+/* END OF KONTAKT CSS */
+
+/* BLOG CSS */
+.blog {
+  background-color: rgb(50, 50, 50);
+  height: 900px;
+  padding: 20px;
+}
+
+.btop {
+  margin-top: 20px;
+}
+
+.bheader1 {
+  color: #f07232;
+  font-family: "Quicksand", sans-serif;
+  font-size: 25px;
+}
+
+.bheader2 {
+  color: white;
+  font-size: 25px;
+  font-weight: 100;
+  margin-top: 10px;
+}
+
+.btext {
+  color: white;
+  font-family: "Quicksand", sans-serif;
+  font-size: 17px;
+  margin-top: 20px;
+}
+/* END OF BLOG CSS */
+
+
+/* RESPONSIVE CSS */
+@media screen and (min-width: 1600px){
+  .covercontent{
+    top: 400px;
+  }
+
+  .historie{
+    height: 1200px;
+  }
+}
+
+@media screen and (min-width: 1000px){
+  .home{
+    width: 100%;
+    overflow-x: hidden;
+  }
+  .coverheader1{
+    font-size: 35px;
+  }
+
+  .coverheader2{
+    font-size: 60px;
+  }
+
+  .coverheader3{
+    font-size: 60px;
+  }
+
+  .covertext{
+    width: 500px;
+  }
+
+  .coverimg{
+    width: 100%;
+  }
+
+  .valuesection{
+    height: 1200px;
+  }
+
+  .portfolio{
+    height: 1000px;
+  }
+
+  .porttop{
+    left: 200px;
+  }
+
+  .service{
+    height: 850px;
+  }
+
+  .servsection{
+    width: 600px;
+  }
+
+  .historie{
+    height: 1000px;
+  }
+
+  .cimg{
+    width: 90vw;
+    margin-left: 30px;
+  }
+
+  .input{
+    width: 600px;
+  }
+
+  .textarea{
+    width: 600px;
+  }
+
+  .submitbtn{
+    width: 300px;
+  }
+
+  .blog{
+    height: 1000px;
+  }
+}

@@ -1,0 +1,71 @@
+@import url("https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap");
+
+.navigation{
+    background-color: black;
+    padding: 15px;
+    z-index: 2000;
+}
+
+.logo{
+    width: 220px;
+}
+
+.navlink{
+    text-decoration: none;
+}
+
+/* BURGER MENU CSS */
+.burgermenu{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.burgerbtn{
+    background: none;
+    border: none;
+}
+
+.mobilemenu {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgb(0, 0, 0);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 15px;
+  z-index: 2000;
+}
+
+.burgerlinks{
+    position: relative;
+    left: 50px;
+    top: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.mobilelink{
+    font-family: "Quicksand", sans-serif;
+    font-size: 25px;
+    font-weight: 500;
+    color: white;
+}
+
+.burgericon{
+    color: #F07232;
+    font-size: 40px;
+}
+
+.burgerclosebtn{
+    height: 50px;
+    background: none;
+    border: none;
+}
+/* END OF BURGER MENU CSS */

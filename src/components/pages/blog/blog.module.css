@@ -1,0 +1,89 @@
+
+
+.blog{
+    background-color: black;
+}
+
+/* PAGE TOPPER CSS */
+.pagetop{
+    height: 250px;
+    background-image: url("/images/studio.jpg");
+    background-size: cover;
+    background-blend-mode: overlay;
+    background-color: rgb(58, 58, 58);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+    padding: 10px;
+}
+
+.pageheader{
+    color: white;
+    font-weight: 100;
+}
+
+.pagelocation{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+
+.pageneutral{
+    font-family: "Quicksand", sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    color: white;
+}
+
+.pageactive{
+    color: #f07232;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+}
+/* END OF PAGE TOPPER CSS */
+
+.blogarea{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.blogcontainer{
+    width: 90vw;
+    margin-top: 50px;
+}
+
+.blogpost{
+    border: 1px solid rgb(56, 56, 56);
+    margin-top: 50px;
+    padding: 20px;
+}
+
+.blogimg{
+    width: 100%;
+}
+
+.blogcontent{
+    margin-top: 40px;
+}
+
+a{
+    text-decoration: none;
+}
+
+.title{
+    font-family: "Quicksand", sans-serif;
+    font-weight: 500;
+    font-size: 23px;
+    color: #f07232;
+}
+
+.teaser{
+    font-family: "Quicksand", sans-serif;
+    font-size: 18px;
+    color: white;
+    margin-top: 20px;
+}

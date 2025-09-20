@@ -1,0 +1,218 @@
+
+
+.kontakt{
+    
+}
+
+.pagetop{
+    height: 300px;
+    background-image: url("/images/studio.jpg");
+    background-size: contain;
+    background-blend-mode: overlay;
+    background-color: rgb(58, 58, 58);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+    padding: 10px;
+}
+
+.pageheader{
+    color: white;
+    font-weight: 100;
+}
+
+.pagelocation{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+
+.pageneutral{
+    font-family: "Quicksand", sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    color: white;
+}
+
+.pageactive{
+    color: #f07232;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+}
+
+.kontaktcontainer {
+  height: 1100px;
+  background-color: black;
+}
+
+.ktop {
+  padding: 30px;
+  z-index: 1000;
+}
+
+.kheader1 {
+  color: #f07232;
+  font-family: "Quicksand", sans-serif;
+  font-size: 25px;
+}
+
+.kheader2 {
+  color: white;
+  font-size: 25px;
+  font-weight: 100;
+  margin-top: 10px;
+}
+
+.ktext {
+  color: white;
+  font-family: "Quicksand", sans-serif;
+  margin-top: 10px;
+}
+
+.kformular {
+  padding-bottom: 50px;
+  z-index: 500;
+}
+
+.kontaktinfo {
+  padding: 40px;
+}
+
+.infosection {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-top: 50px;
+}
+
+.infoicon {
+  color: #f07232;
+  font-size: 40px;
+}
+
+.infotext {
+  color: white;
+  font-size: 20px;
+  font-family: "Quicksand", sans-serif;
+  margin-left: 20px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.input {
+  width: 300px;
+  height: 30px;
+  padding: 10px;
+  background: transparent;
+  color: white;
+  outline: none;
+  font-family: "Quicksand", sans-serif;
+  font-size: 15px;
+}
+
+.input::placeholder {
+  color: white;
+}
+
+.textarea {
+  color: white;
+  resize: none;
+  width: 300px;
+  height: 100px;
+  padding: 10px;
+  background: transparent;
+  font-family: "Quicksand", sans-serif;
+  font-size: 15px;
+  outline: none;
+}
+
+.textarea::placeholder {
+  color: white;
+}
+
+.submitsection {
+  display: flex;
+  justify-content: start;
+  width: 320px;
+}
+
+.submitbtn {
+  width: 200px;
+  height: 50px;
+  background: transparent;
+  color: #f07232;
+  border: 2px solid #f07232;
+  font-family: "Quicksand", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.confirmoverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.confirmbox {
+  background: #000000;
+  border-radius: 16px;
+  height: 100vh;
+  padding: 28px 24px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.confirmtitle {
+  font-family: "Quicksand", sans-serif;
+  font-size: 24px;
+  color: white;
+  margin-top: 200px;
+}
+
+.confirmtext {
+  font-family: "Quicksand", sans-serif;
+  color: #ffffff;
+  margin-top: 30px;
+}
+
+.confirmclose {
+  font-family: "Quicksand", sans-serif;
+  font-size: 15px;
+  font-weight: 1000;
+  background-color: #000000;
+  border: 2px solid #f07232;
+  color: #f07232;
+  padding: 15px;
+  width: 200px;
+  margin-top: 50px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .confirmBox {
+    transform: scale(0.98);
+    opacity: 0;
+    animation: pop 0.18s ease forwards;
+  }
+  @keyframes pop {
+    to {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+}

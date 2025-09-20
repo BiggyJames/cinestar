@@ -1,0 +1,141 @@
+.questions {
+  background-color: black;
+}
+
+/* PAGE TOPPER CSS */
+.pagetop {
+  height: 300px;
+  background-image: url("/images/studio.jpg");
+  background-size: contain;
+  background-blend-mode: overlay;
+  background-color: rgb(58, 58, 58);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 30px;
+  padding: 10px;
+}
+
+.pageheader {
+  color: white;
+  font-weight: 100;
+}
+
+.pagelocation {
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+}
+
+.pageneutral {
+  font-family: "Quicksand", sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  color: white;
+}
+
+.pageactive {
+  color: #f07232;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+}
+/* END OF PAGE TOPPER CSS */
+
+.faq {
+  margin-top: 100px;
+}
+
+.faqtop {
+  padding: 20px;
+}
+
+.fheader1 {
+  font-family: "Quicksand", sans-serif;
+  font-size: 22px;
+  font-weight: 500;
+  color: #f07232;
+}
+
+.fheader2 {
+  color: white;
+  font-weight: 100;
+}
+
+.toptext {
+  font-family: "Quicksand", sans-serif;
+  font-size: 18px;
+  color: white;
+  margin-top: 30px;
+}
+
+.dropdown {
+  display: grid;
+  gap: 12px;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.item {
+  background: #fff;
+  overflow: hidden;
+  transition: 0.2s ease-in-out;
+}
+
+.trigger {
+  list-style: none;
+  cursor: pointer;
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.q {
+  font-family: "Quicksand", sans-serif;
+  font-size: 20px;
+  font-weight: 1000;
+  transition: 0.2s ease-in-out;
+}
+
+.item[open] {
+  background-color: #f07232;
+}
+
+.item[open] .q {
+    color: white;
+}
+
+.item[open] .icon {
+  transform: rotate(180deg);
+  color: white;
+}
+
+.icon {
+  inline-size: 20px;
+  block-size: 20px;
+  position: relative;
+  transition: 0.2s ease-in-out;
+}
+
+.panel {
+  font-family: "Quicksand", sans-serif;
+  border-top: 1px solid #e5e7eb;
+  padding: 12px 16px;
+  color: #ffffff;
+  background-color: rgb(0, 0, 0);
+}
+
+.content {
+  margin: 0;
+}
+
+.status {
+  color: #374151;
+}
+
+.error {
+  color: crimson;
+}
